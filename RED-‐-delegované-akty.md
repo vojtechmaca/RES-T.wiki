@@ -1,4 +1,5 @@
-# Nařízení Komise v přenesené pravomoci (EU) 2023/1184 ze dne 10. února 2023, kterým se doplňuje směrnice Evropského parlamentu a Rady (EU) 2018/2001 stanovením unijní metodiky, v níž jsou vymezena podrobná pravidla pro výrobu kapalných a plynných paliv z obnovitelných zdrojů nebiologického původu používaných v odvětví dopravy
+# RFNBO a RCF
+**_Nařízení Komise v přenesené pravomoci (EU) 2023/1184 ze dne 10. února 2023, kterým se doplňuje směrnice Evropského parlamentu a Rady (EU) 2018/2001 stanovením unijní metodiky, v níž jsou vymezena podrobná pravidla pro výrobu kapalných a plynných paliv z obnovitelných zdrojů nebiologického původu používaných v odvětví dopravy_**
 
 * pravidla mají zajistit, aby tato paliva mohla být vyráběna pouze z "dodatečné" elektřiny z obnovitelných zdrojů, která byla vyrobena ve stejnou dobu a ve stejné oblasti jako jejich vlastní výroba.
 * zvláštní kritéria pro výrobce vodíku, aby prokázali, že elektřina, kterou používají, je obnovitelná, a to jak v případě, že je jejich výrobní zařízení přímo připojeno k zařízení na výrobu elektřiny z obnovitelných zdrojů, tak v případě, že je elektřina odebírána ze sítě.  V případě druhé možnosti stanoví akt několik způsobů, jak prokázat, že používaná elektřina je z obnovitelných zdrojů, včetně případů, kdy je poptávka omezena a kdy daná nabídková zóna dosáhne 90% podílu elektřiny z obnovitelných zdrojů na skladbě zdrojů elektřiny nebo kdy je emisní náročnost elektřiny nižší než určitá prahová hodnota ().
@@ -7,7 +8,7 @@
 * Od ledna 2030 budou muset všichni výrobci vodíku z obnovitelných zdrojů, včetně těch, kteří podepsali smlouvu se stávajícími výrobnami elektřiny z obnovitelných zdrojů, vyrovnávat nakoupenou elektřinu na hodinovém základě (hodinový matching).
 
 
-# Nařízení Komise v přenesené pravomoci (EU) 2023/1185 ze dne 10. února 2023 kterým se doplňuje směrnice Evropského parlamentu a Rady (EU) 2018/2001 stanovením minimální hodnoty pro úspory emisí skleníkových plynů z recyklovaných paliv s obsahem uhlíku a upřesněním metodiky pro posuzování úspor emisí skleníkových plynů z kapalných a plynných paliv z obnovitelných zdrojů nebiologického původu používaných v odvětví dopravy a z recyklovaných paliv s obsahem uhlíku
+_**Nařízení Komise v přenesené pravomoci (EU) 2023/1185 ze dne 10. února 2023 kterým se doplňuje směrnice Evropského parlamentu a Rady (EU) 2018/2001 stanovením minimální hodnoty pro úspory emisí skleníkových plynů z recyklovaných paliv s obsahem uhlíku a upřesněním metodiky pro posuzování úspor emisí skleníkových plynů z kapalných a plynných paliv z obnovitelných zdrojů nebiologického původu používaných v odvětví dopravy a z recyklovaných paliv s obsahem uhlíku**_
 * minimální hodnota úspor emisí skleníkových plynů ve výši 70 %
 * zachycené emise ze spalování neudržitelných paliv při výrobě elektřiny by měly být považovány za nevyprodukované emise do roku 2035
 * emise pocházející z jiných použití neudržitelných paliv by měly být považovány za nevyprodukované emise do roku 2040
