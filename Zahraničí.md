@@ -36,6 +36,8 @@ podpora pro pokročilý biometan kobminací:
 * GSE vyplácí podporu měsíčně na základě objemu biometanu vtlačeného do sítě změřeného TSO/DSO a reportovaného GSE nebo přímo beneficientem
 ![image](https://github.com/vojtechmaca/RES-T/assets/101498614/c415a092-6ea1-4f69-a0cd-1bbdd6dd7e34)
 
+zdroj: https://competition-cases.ec.europa.eu/cases/SA.100704
+
 
 ## Švédsko - státní podpory pro bioplyn, biopropan a konverzi na biometan
 
