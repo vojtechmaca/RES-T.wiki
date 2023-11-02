@@ -2,21 +2,21 @@
 
 ## Cíl a podcíle (čl. 25)
 
-Dle revidovaného čl. 25 směrnice  mají členské státy dodavatelům energie pro dopravu stanovit povinnost zajistit, aby množství obnovitelných zdrojů energie v konečné spotřebě v sektoru dopravy vedlo buď: 
+Dle revidovaného čl. 25 směrnice  mají členské státy dodavatelům energie pro dopravu stanovit povinnost zajistit, aby **množství obnovitelných zdrojů energie v konečné spotřebě v sektoru dopravy** vedlo buď: 
 * k podílu energie z obnovitelných zdrojů ve výši nejméně 29 % do roku 2030 (čl. 25/1/a/i), 
 * nebo ke snížení intenzity skleníkových plynů o nejméně 14,5 % do roku 2030 (čl. 25/1/a/ii) oproti referenčnímu výchozímu stavu (čl. 27/1/b).  
 
 Vykazovat nicméně mají členské státy jak dosažený podíl OZE, tak snížení intenzity emisí skleníkových plynů. Tato povinnost může být stanovena jako objemový nebo energetický (tj. v případě volby podílu energie) nebo pro emise skleníkových plynů (v případě snížení emisní intenzity); stanovenou výši cíle lze rozlišovat mezi energetickými nosiči.
 
-Dosavadní podcíl pro pokročilá biopaliva a bioplyn uvedených v části A přílohy IX je nahrazen novým závazným kombinovaným podcílem pro obnovitelná paliva nebiologického původu (RFNBO) a pokročilá biopaliva a bioplyn vyrobené ze surovin uvedených v části A přílohy IX na úrovni 5,5 % do roku 2030, přičemž závazný minimální podíl RFNBO v dopravě do roku 2030 činí 1 % (čl. 25/1/b; energeticky tedy jen poloviční vzhledem k uplatnění multiplikátorů). 
+Dosavadní podcíl pro pokročilá biopaliva a bioplyn uvedených v části A přílohy IX je nahrazen novým **závazným kombinovaným podcílem pro obnovitelná paliva nebiologického původu (RFNBO) a pokročilá biopaliva a bioplyn** vyrobené ze surovin uvedených v části A přílohy IX na úrovni 5,5 % do roku 2030, přičemž závazný minimální podíl RFNBO v dopravě do roku 2030 činí 1 % (čl. 25/1/b; energeticky tedy jen poloviční vzhledem k uplatnění multiplikátorů). 
 
-Směrnice zároveň vyzývá členské státy, aby si stanovily diferenciované podcíle pro biopaliva a bioplyn vyrobené ze surovin v příloze IX/A a pro RFNBO, tak aby byl podpořen rozvoj obou těchto paliv. Navíc, dojde-li k rozšíření seznamu surovin v příloze IX/A, poukazuje směrnice na možnost zvýšit cílový podíl pokročilých biopaliv a bioplynu.  
+Směrnice zároveň vyzývá členské státy, aby si stanovily **diferenciované podcíle** pro biopaliva a bioplyn vyrobené ze surovin v příloze IX/A a pro RFNBO, tak aby byl podpořen rozvoj obou těchto paliv. Navíc, dojde-li k rozšíření seznamu surovin v příloze IX/A, poukazuje směrnice na možnost zvýšit cílový podíl pokročilých biopaliv a bioplynu.  
 
 Směrnice rovněž umožňuje z podcíle pro pokročilá biopaliva a bioplyn vyjmout dodavatele elektřiny nebo RFNBO. 
 
-Pro započtení RFNBO do cíle a podcíle platí, že mohou být započteny i při jejich použití jako meziproduktu při výrobě konvenčních paliv nebo biopaliv; ve druhém případě však jen za splnění podmínky, že úspora emisí z využití RFNBO není (zároveň) započtena do úspory emisí vyrobených biopaliv. Obdobně lze do výpočtu zohlednit i bioplyn vtlačený do sítě.
+Pro započtení **RFNBO** do cíle a podcíle platí, že mohou být započteny i při jejich **použití jako meziproduktu** při výrobě konvenčních paliv nebo biopaliv; ve druhém případě však jen za splnění podmínky, že úspora emisí z využití RFNBO není (zároveň) započtena do úspory emisí vyrobených biopaliv. Obdobně lze do výpočtu zohlednit i bioplyn vtlačený do sítě.
 
-Členské státy mají zavést mechanismus výměny kreditů za dodávky energie z obnovitelných zdrojů do odvětví dopravy - dodavatelé obnovitelné elektřiny do veřejných dobíjecích bodů pro elektrická vozidla (=provozovatelé?) mají získávat kredity (ať už mají či nemají uloženou povinnost dodavatele paliv) a mohou je prodat dodavatelům paliv, kteří je mohou použít ke splnění povinnosti zajištění podílu OZE (odst. 1 pododst. 1). Soukromé dobíjecí body mohou být zahrnuty, pokud lze prokázaz, že elektřina z obnovitelných zdrojů dodáváná do těchto bodů je poskytována výhradně elektrickým vozidlům.
+Členské státy mají zavést **mechanismus výměny kreditů** za dodávky energie z obnovitelných zdrojů do odvětví dopravy - dodavatelé obnovitelné elektřiny do veřejných dobíjecích bodů pro elektrická vozidla (=provozovatelé?) mají získávat kredity (ať už mají či nemají uloženou povinnost dodavatele paliv) a mohou je prodat dodavatelům paliv, kteří je mohou použít ke splnění povinnosti zajištění podílu OZE (odst. 1 pododst. 1). Soukromé dobíjecí body mohou být zahrnuty, pokud lze prokázaz, že elektřina z obnovitelných zdrojů dodáváná do těchto bodů je poskytována výhradně elektrickým vozidlům.
 
 
 ## Výpočty podílů (čl. 27)
