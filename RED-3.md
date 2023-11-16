@@ -16,7 +16,7 @@ Směrnice rovněž umožňuje z podcíle pro pokročilá biopaliva a bioplyn vyj
 
 Pro započtení **RFNBO** do cíle a podcíle platí, že mohou být započteny i při jejich **použití jako meziproduktu** při výrobě konvenčních paliv nebo biopaliv; ve druhém případě však jen za splnění podmínky, že úspora emisí z využití RFNBO není (zároveň) započtena do úspory emisí vyrobených biopaliv. Obdobně lze do výpočtu zohlednit i bioplyn vtlačený do sítě.
 
-Členské státy mají zavést **mechanismus výměny kreditů** za dodávky energie z obnovitelných zdrojů do odvětví dopravy - dodavatelé obnovitelné elektřiny do veřejných dobíjecích bodů pro elektrická vozidla (=provozovatelé?) mají získávat kredity (ať už mají či nemají uloženou povinnost dodavatele paliv) a mohou je prodat dodavatelům paliv, kteří je mohou použít ke splnění povinnosti zajištění podílu OZE (odst. 1 pododst. 1). Soukromé dobíjecí body mohou být zahrnuty, pokud lze prokázaz, že elektřina z obnovitelných zdrojů dodáváná do těchto bodů je poskytována výhradně elektrickým vozidlům.
+Členské státy mají zavést **mechanismus výměny kreditů** za dodávky energie z obnovitelných zdrojů do odvětví dopravy - dodavatelé obnovitelné elektřiny do veřejných dobíjecích bodů pro elektrická vozidla (=provozovatelé?) mají získávat kredity (ať už mají či nemají uloženou povinnost dodavatele paliv) a mohou je prodat dodavatelům paliv, kteří je mohou použít ke splnění povinnosti zajištění podílu OZE (odst. 1 pododst. 1). Soukromé dobíjecí body mohou být zahrnuty, pokud lze prokázat, že elektřina z obnovitelných zdrojů dodávaná do těchto bodů je poskytována výhradně elektrickým vozidlům.
 
 
 ## Výpočty podílů (čl. 27)
