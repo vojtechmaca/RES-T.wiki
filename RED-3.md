@@ -29,7 +29,7 @@ Pro určení množství energie dodané do sektoru dopravy se má použít:
 
 **Výpočetní vzorec:**
 * **jmenovatel**: všechna paliva a elektřina  dodávaná do odvětví dopravy  (množství energie);
-* **čitatel**: energie z obnovitelných zdrojů dodávaná pro všechny druhy dopravy na území členského státu ; lze započítat i recyklovaná paliva s obsahem uhlíku (RCF); 
+* **čitatel**: energie z obnovitelných zdrojů dodávaná pro všechny druhy dopravy na území členského státu; lze započítat i recyklovaná paliva s obsahem uhlíku (RCF); 
 * **multiplikátory**: 
   * podíl biopaliv a bioplynu ze surovin uvedených v příloze IX a RFNBO se považuje za dvojnásobek jejich energetického obsahu;
   * podíl obnovitelné elektřiny se považuje za 4násobek jejího energetického obsahu, pokud je dodávána do silniční dopravy, do železniční dopravy se může považovat za 1,5násobek;
