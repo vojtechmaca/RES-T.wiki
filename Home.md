@@ -1,6 +1,6 @@
 # RES-T wiki
 
-Pracovní wiki projektu MOSUMO.
+Pracovní wiki projektu TK04010099 MOSUMO - Modelová podpora čisté a udržitelné mobility v ČR.
 
 **Tématické okruhy:**
 1. legislativa
@@ -8,3 +8,5 @@ Pracovní wiki projektu MOSUMO.
 1. suroviny a ostatní zdroje
 1. technologie
 1. modelování
+
+Zpráva - vyhodnocení aktuálního vývoje a plnění závazků v oblasti využití OZE v dopravě za rok 2022 je dostupná [zde](https://github.com/vojtechmaca/RES-T/blob/main/V3_Vyhodnoceni_aktualniho_vyvoje.pdf).
