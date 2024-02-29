@@ -21,7 +21,8 @@ podpora pro pokročilý biometan kobminací:
 * uchazeči musí mít stavební povolení a povolení k provozu a pokud mají být připojeni na přenosovou/distribuční soustavu akceptovat "odhad připojení" od příslušného provozovatele TS/DS (ti mají povinnost připojení)
 * možnost zapojení zahraničních výroben biometanu, které fyzicky importují vyrobený biometan do Itálie - podmíněno dohodou o spolupráci s čl. státem, v němž je výrobna lokalizována
 * do dopravy může být alokován objem výroby max 1,1 mld. m3 ročně 
-* financováno z RRF, trvání schéma do 30/6/2026, celkový rozpočet 1,73 mld. €
+* financováno z RRF, celkový rozpočet 1,73 mld. €
+* Investiční dotace bude vyplácena do 30. června 2026, pobídková sazba bude vyplácena po dobu 15 let ode dne uvedení provozovny do provozu.
 
 **Výkupní tarif (FIT)**
 * pouze pro výrobny s kapacitou do 250 m3/h
