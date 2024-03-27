@@ -1,29 +1,3 @@
-# Švédsko - státní podpory pro bioplyn, biopropan a konverzi na biometan
-
-**Prolongation and modification of biogas scheme for motor fuel in Sweden**
-_State Aid SA.56908 (2020/N) – Sweden_
-
-* full energy tax exemption and a full CO2 tax exemption
-  * food-based biogas will no longer be eligible for the tax exemptions; 
-  * non-food based bio-propane will also be eligible for the tax exemptions, in addition to non-food based biogas
-  * food-based biogas would be taxed at the rate of fossil methane (natural gas) and food-based bio-propane at the rate of LPG (same applies for unsustainable biogas and bio-propane)
-  * Sweden does not apply a quota system, blending obligation or any other system with similar effects for biogas and bio-propane used as motor fuel
-  * duration: 1/1/2021-31/12/2030
-
-**State aid for the production of biogas upgraded to biomethane**
-_State Aid SA.103184 - Sweden_
-
-operating aid:
-* for biogas upgraded to biomethane max 0.30 SEK/kWh of biogas produced
-* for biogas upgraded to biomethane and then liquified max 0.45 SEK/kWh of biogas produced
-* aid may not exceed the difference between production costs and the market price of the energy concerned
-* any investment aid received for an installation shall be deducted from the production costs for determination of amount of aid 
-* annual budget: 700 000 000 SEK
-* applications submitted to Swedish Energy Agency
-* duration: 01.05.2022 - 31.12.2023
-* no aid for biogas produced from landfills
-
-
 # Nizozemí
 ## Renewable Energy for Transport 2022-2030 Obligations
 
@@ -36,10 +10,13 @@ The reduction obligations requires companies to reduce the average greenhouse em
 For the purpose of determining the level of the annual obligation and the reduction obligation, companies must enter their duty-paid fuel deliveries in the Energy for Transport Registry on an annual basis. The level of the obligations is expressed in Renewable Energy Units (HBEs).
 
 Companies must meet their obligations by ensuring that, at a fixed date in the year, i.e. 30 April, they have a sufficient number HBEs in their account in the Energy for Transport Registry.
+
 To encourage the use of specific feedstocks or forms of renewable energy, and discourage the use of others, the overall annual obligation has been subdivided into a subtarget and limitations:
-•	a subtarget for the use of advanced biofuels (produced from specific waste streams and residues), rising from 1.8% in 2022 to 7% in 2030;
-•	a fixed limitation of 1.4% for the use of conventional biofuels (from food or feed crops);
-•	a fixed limitation of 10% for the use of biofuels from used oils and fats.
+
+* a subtarget for the use of advanced biofuels (produced from specific waste streams and residues), rising from 1.8% in 2022 to 7% in 2030;
+* a fixed limitation of 1.4% for the use of conventional biofuels (from food or feed crops);
+* a fixed limitation of 10% for the use of biofuels from used oils and fats.
+
 At the heart of the Energy for Transport system is a market mechanism based on renewable energy units (hernieuwbare brandstofeenheden, HBEs). Both the annual obligation and the reduction obligation are expressed as a required number of HBEs. In order to comply, companies subject to an obligation must ensure they hold sufficient HBEs in their account in the Energy for Transport Registry before 1 May of each year.
 
 HBEs are created when companies deliver renewable energy and register the relevant deliveries in the REV. Companies that are subject to an obligation can choose to register deliveries to obtain HBEs or to purchase HBEs from other companies. To this end, the Dutch government has set up an emissions trading system through which participants can jointly deliver their mandatory share of renewable energy in the most cost-effective way.
@@ -87,5 +64,33 @@ zdroj: https://www.emissionsauthority.nl/topics/obligations---renewable-energy-f
 
 ![image](https://github.com/vojtechmaca/RES-T/assets/101498614/02f54314-8db3-4e77-ab6d-14fbdedffe78)
 
-
 zdroj: EC State Aid Register - case SA.100461 
+
+
+
+***
+
+# Švédsko - státní podpory pro bioplyn, biopropan a konverzi na biometan
+
+**Prolongation and modification of biogas scheme for motor fuel in Sweden**
+_State Aid SA.56908 (2020/N) – Sweden_
+
+* full energy tax exemption and a full CO2 tax exemption
+  * food-based biogas will no longer be eligible for the tax exemptions; 
+  * non-food based bio-propane will also be eligible for the tax exemptions, in addition to non-food based biogas
+  * food-based biogas would be taxed at the rate of fossil methane (natural gas) and food-based bio-propane at the rate of LPG (same applies for unsustainable biogas and bio-propane)
+  * Sweden does not apply a quota system, blending obligation or any other system with similar effects for biogas and bio-propane used as motor fuel
+  * duration: 1/1/2021-31/12/2030
+
+**State aid for the production of biogas upgraded to biomethane**
+_State Aid SA.103184 - Sweden_
+
+operating aid:
+* for biogas upgraded to biomethane max 0.30 SEK/kWh of biogas produced
+* for biogas upgraded to biomethane and then liquified max 0.45 SEK/kWh of biogas produced
+* aid may not exceed the difference between production costs and the market price of the energy concerned
+* any investment aid received for an installation shall be deducted from the production costs for determination of amount of aid 
+* annual budget: 700 000 000 SEK
+* applications submitted to Swedish Energy Agency
+* duration: 01.05.2022 - 31.12.2023
+* no aid for biogas produced from landfills
