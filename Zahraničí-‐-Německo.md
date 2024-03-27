@@ -1,6 +1,6 @@
-# Německo: GHG Quota market
+# Německo: Obchodování s GHG kvótami
 
-### Schéma verifikace a obchodování s kvótami
+## Schéma verifikace a obchodování s kvótami
 
 ![image](https://github.com/vojtechmaca/RES-T/assets/101498614/c08860b6-d210-41e2-a1ea-3e4dc2d3666c)
 
