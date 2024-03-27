@@ -3,9 +3,9 @@ _State Aid SA.100704 (2021/N) – Italy - RRF - Support scheme for the promotion
 
 podpora pro pokročilý biometan kobminací:
 * investičního grantu až 40 % způsobilých investičních nákladů (omezeno do 30/6/2026)
-* pobídkovýého tarifu ve formě výkupní ceny nebo bonusu pro výrobce biometanu vybrané v tendru
+* pobídkového tarifu ve formě výkupní ceny nebo bonusu pro výrobce biometanu vybrané v tendru.
 
-předpokládaný max roční objem produkce 2,5 mld. m3 biometanu:
+Předpokládaný max roční objem produkce 2,5 mld. m3 biometanu
 * suroviny dle přílohy IX/A RED II, min úspora emisí GHG 65 % pro využití v dopravě a 80 % pro ostatní účely
 * povinný certifikační systém pro ověření souladu s kritérii udržitelnosti a úspory emisí GHG
 * nelze vyloučit přiznání podpory pro biometan z potravinářských a krmných plodin, ale pouze v omezeném rozsahu nepřekračujícím limity stanovené RED II
