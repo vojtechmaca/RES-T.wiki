@@ -1,16 +1,22 @@
 # Německo: GHG Quota market
 
-![image](https://github.com/vojtechmaca/RES-T/assets/101498614/2eb16057-d3a3-4b39-9b26-afa9261f0c86)
- 
+### Schéma verifikace a obchodování s kvótami
+
+![image](https://github.com/vojtechmaca/RES-T/assets/101498614/c08860b6-d210-41e2-a1ea-3e4dc2d3666c)
+
+_Zdroj: DBFZ 11/2022_
+
 GHG quota trading is intended to increase the share of renewable energies in the transport sector. Distributors of fossil fuels are obliged to reduce their greenhouse gas (GHG) emissions. This can be achieved by selling low-emission fuels, or the distributor can purchase certified GHG quotas from third parties as a quota obligated party. These can be operators of charging stations or hydrogen filling stations, for example, which can generate additional revenue in this way.
 
 According to the update of § 37a BImSchG, the required quota increases gradually from 7% in 2022 to 25% in 2030. If the reduction quotas are not met, the quota obligated party will incur penalties, which were raised from €470 to €600 per ton of CO2 in 2021.
+
 
 _For whom is GHG quota trading beneficial?_
 Renewable fuel distributors can make profits as quota providers under Section 37a BImSchG by selling their over-fulfilled quotas. The trade can be done by an intermediary service provider who cumulates and sells the accruing quotas. After the main customs office certifies the quotas, the intermediary company sells them to quota providers and pays out the proceeds to the quota providers.
 
 Operators of public charging points and hydrogen refueling stations can sell their quotas for the electricity or green hydrogen they put into circulation. Flat rates can be paid out for non-public charging points, e.g. on company premises.
 
+![image](https://github.com/vojtechmaca/RES-T/assets/101498614/2eb16057-d3a3-4b39-9b26-afa9261f0c86)
 zdroj: https://emcel.com/de/thg-quotenhandel/
 
 Most of the quota is achieved by blending biofuels into gasoline and diesel fuel – the renewable fuel is placed on the market by the obligated party itself as a fulfillment component of the quota – proof is provided to the Main Customs Office.
@@ -21,7 +27,7 @@ In the case of electricity in road transport, the amount of electricity drawn fr
 
 The resulting reduction can, in turn, be counted towards the quota via a corresponding emissions trade and the formal transfer of the quota obligation to a third party or parties, in this case the electricity suppliers. Distributors of liquid or gaseous biogenic fuels can only have these fuels counted towards the quota if they can prove that they meet the sustainability criteria required under the Biofuels Sustainability Ordinance.
 
-
+Zdroje: EMCEL - https://emcel.com/de/thg-quotenhandel/, DBFZ (2023) Monitoring renewable energies in transport, dena (2023) Marketmonitoring - Bioenergie 
 
 ## Započítávání elektřiny do kvóty snížení skleníkových plynů 
 
@@ -53,4 +59,4 @@ Důkazy pro zohlednění elektřiny z obnovitelných zdrojů energie (kromě ji�
 * prokázání, že se energie byla získána z větrné nebo solární elektrárny a nikoli ze sítě)
 * hodnoty jsou průkazné a pokud pochází z větrného nebo solárního zdroje, tak je lze zohlednit, pokud jsou naměřeny elektroměry, které umožňují zobrazování údajů v 15minutových intervalech
 
- 
+ Zdroje: UBA, 38. BImSchV
